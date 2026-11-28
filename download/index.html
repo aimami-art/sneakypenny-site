@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Sneaky Penny: 3D Puzzle</title>
+<meta name="description" content="Download Sneaky Penny: 3D Puzzle, free on iPhone and Android.">
+<link rel="stylesheet" href="../style.css">
+<script>
+(function () {
+  var ua = navigator.userAgent || '';
+  var stay = location.search.indexOf('stay') >= 0;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios && !stay) location.replace('https://apps.apple.com/app/id6817351737');
+  if (/Android/.test(ua)) {
+    document.documentElement.className += ' android';
+    // In-app browsers (Instagram, Facebook, other WebViews) cannot hand a play.google.com link
+    // to the Play Store app, but they do open market:// links.
+    var inApp = /Instagram|FBAN|FBAV|FB_IAB/.test(ua) || /; wv\)/.test(ua);
+    var ref = /Instagram/.test(ua) ? '&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial' : '';
+    var market = 'market://details?id=com.finamap.sneakypenny' + ref;
+    document.addEventListener('DOMContentLoaded', function () {
+      var links = document.querySelectorAll('[data-market]');
+      for (var i = 0; i < links.length; i++) if (inApp || links[i].getAttribute('data-market') === 'always') links[i].href = market;
+    });
+    if (inApp && !stay) location.replace(market);
+  }
+})();
+</script>
+</head>
+<body>
+<header class="top"><div class="inner">
+  <a class="brand" href="../"><img class="devil" src="../devil.png" alt="" width="34" height="34">Sneaky Penny</a>
+  <nav>
+    <a href="../privacy/">Privacy</a>
+    <a href="../terms/">Terms</a>
+    <a href="../support/">Support</a>
+  </nav>
+</div></header>
+<main>
+  <div class="hero">
+    <img class="app-icon" src="../app-icon.png" alt="Sneaky Penny app icon" width="96" height="96">
+    <h1>Sneaky Penny: 3D Puzzle</h1>
+    <p>Free on iPhone and Android.</p>
+    <div class="stores">
+      <a href="https://apps.apple.com/app/id6817351737"><img src="../badges/app-store.png" alt="Download on the App Store" height="56"></a>
+      <a data-market href="https://play.google.com/store/apps/details?id=com.finamap.sneakypenny"><img src="../badges/google-play.png" alt="Get it on Google Play" height="56"></a>
+    </div>
+    <div class="android-only">
+      <p class="hint"><a data-market="always" href="market://details?id=com.finamap.sneakypenny">Open in the Play Store app</a></p>
+      <p class="hint">Nothing happens inside Instagram? Tap ⋮ at the top right, choose “Open in Chrome”, then tap the Google Play button again. Or open Google Play and search “Sneaky Penny”.</p>
+    </div>
+  </div>
+</main>
+<footer><div class="inner">
+  © 2026 Finamap Yazılım ve Dan. Ltd. Şti. · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a>
+</div></footer>
+</body>
+</html>
